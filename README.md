@@ -12,7 +12,7 @@ Project Overview & EDA Workflow
    
    >df.describe(): Generates summary statistics for numerical features, such as mean, standard deviation, minimum, maximum, and quartile values.
    
-3. Data Cleaning & Preprocessing
+2. Data Cleaning & Preprocessing
    
    >df.duplicated().sum() / df.drop_duplicates(): Checks for duplicate rows across the dataset and removes them to prevent data leakage or biased results.
    
@@ -22,7 +22,7 @@ Project Overview & EDA Workflow
    
    >df.isnull().sum() / df.dropna(): Detects missing values per feature and drops rows containing missing data.
    
-5. Exploratory Data Analysis & Visualization
+3. Exploratory Data Analysis & Visualization
    
 - Univariate Analysis: Examines individual variables in isolation.
   
@@ -40,7 +40,7 @@ Project Overview & EDA Workflow
      
      >sns.boxplot(): Displays the five-number summary (minimum, Q1, median, Q3, maximum) of numerical features to identify outliers.
      
-7. Feature Encoding & Export
+4. Feature Encoding & Export
    
    >LabelEncoder(): Encodes categorical string variables into numeric integers required by machine learning algorithms.
    
